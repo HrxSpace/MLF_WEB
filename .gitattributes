@@ -1,0 +1,11 @@
+# 统一换行符策略：与源仓库 AI_MLF_WEB 保持一致
+# - 文本文件一律以 LF 入库（跨平台一致，避免 CRLF/LF 混用产生无意义 diff）
+* text=auto eol=lf
+
+# 二进制资源不做换行符转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.woff binary
+*.woff2 binary
