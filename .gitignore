@@ -1,0 +1,11 @@
+# 本仓库是生成物：除这个文件、.gitattributes、.github/ 之外，
+# 其余内容都由源仓库 AI_MLF_WEB 的 publish.cmd 整体重写。
+
+# 防御：git 内部产物与编辑器备份不该进库
+.git*/
+.git.*
+*.bak
+*.orig
+*.rej
+.DS_Store
+Thumbs.db
