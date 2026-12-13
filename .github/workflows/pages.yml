@@ -23,8 +23,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      # 本仓库是 SHA-256 对象格式（GitHub 2026-12 公测特性）。
+      # checkout 从 v6.0.3 才修好 SHA-256 仓库的 init（PR #2439），
+      # v4/v5 会直接在 Checkout 步骤报 hash algorithm 错误。
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
